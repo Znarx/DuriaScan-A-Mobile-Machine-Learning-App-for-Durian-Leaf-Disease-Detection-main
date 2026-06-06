@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943399469307",
+    "project_id": "duriascan-caps-92ebf",
+    "storage_bucket": "duriascan-caps-92ebf.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943399469307:android:bac4541f6516cd6037b05e",
+        "android_client_info": {
+          "package_name": "com.example.duriascan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANXWv5-z-vhixctbf4aSMzFO45qoOMzTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

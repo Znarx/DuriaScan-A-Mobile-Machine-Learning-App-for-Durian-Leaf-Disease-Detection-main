@@ -1,0 +1,7 @@
+0 Algal spot
+1 Healty Durian Leaf
+2 Leaf Blight (phytophthora)
+3 Leaf spot
+4 Not Durian leaf
+5 Object
+6 Yellow leaf
